@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# heavy dataset
+/data/hw08-hair/
